@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('https://i.pinimg.com/736x/ba/b0/16/bab016615fea4d243784e376a16b4550.jpg');
+    color: #4b3832; /* тёплый тёмно-коричневый текст */
+    scroll-behavior: smooth;
+}
+
+.header {
+    background: rgba(75, 56, 50, 0.9); /* тёмно-коричневая шапка */
+    position: fixed;
+    width: 100%;
+    padding: 15px 0;
+    z-index: 1000;
+}
+.header .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header nav a {
+    color: #fff5ec; /* светлый беж */
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.header nav a:hover {
+    color: #d7b19d;
+}
+.logo {
+    color: #fff5ec;
+    font-size: 22px;
+}
+
+.hero {
+    background: linear-gradient(rgba(75, 56, 50, 0.6), rgba(75, 56, 50, 0.6));
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-top: 70px;
+}
+.hero-content {
+    animation: fadeIn 2s ease-in-out;
+}
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 15px;
+}
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #8b5e3c; /* насыщенный коричневый */
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+.btn:hover {
+    background: #7a4f30;
+}
+
+.section {
+    padding: 60px 20px;
+    background: #fff5ec; /* бежевый фон секций */
+    margin: 40px auto;
+    width: 90%;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease;
+}
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background: #f3e5d8;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1 1 200px;
+    transition: transform 0.3s;
+    border: 1px solid #d7b19d;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background: #4b3832;
+    color: #fff5ec;
+    padding: 15px;
+    text-align: center;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+    }
+    .cards {
+        flex-direction: column;
+    }
+}
